@@ -1,0 +1,10 @@
+{
+  "random_seed": 42,
+  "validation_start": "2016-04-16 15:20:00",
+  "calibration_start": "2016-04-26 22:00:00",
+  "test_start": "2016-05-07 04:40:00",
+  "ridge_alphas": [1.0, 10.0, 100.0],
+  "forest_n_estimators": 200,
+  "forest_max_depths": [8, null],
+  "forest_min_samples_leaf": [3, 10]
+}

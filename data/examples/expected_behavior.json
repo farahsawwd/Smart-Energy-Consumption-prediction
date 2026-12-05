@@ -1,0 +1,34 @@
+{
+  "sample_history.csv": {
+    "processed_rows": 432,
+    "scored_rows": 288,
+    "excluded_rows": 144,
+    "candidate_anomalies": 9,
+    "alert_rate": 0.03125,
+    "threshold_wh": 260.70340020315666,
+    "interpretation": "Candidate unusual readings, not confirmed faults or energy waste."
+  },
+  "short_history.csv": {
+    "processed_rows": 100,
+    "scored_rows": 0,
+    "excluded_rows": 100,
+    "candidate_anomalies": 0,
+    "alert_rate": null,
+    "threshold_wh": 260.70340020315666,
+    "interpretation": "Candidate unusual readings, not confirmed faults or energy waste.",
+    "forecast_error": "The next forecast requires a complete preceding 24 hours of history."
+  },
+  "gapped_history.csv": {
+    "processed_rows": 431,
+    "scored_rows": 286,
+    "excluded_rows": 145,
+    "candidate_anomalies": 9,
+    "alert_rate": 0.03146853146853147,
+    "threshold_wh": 260.70340020315666,
+    "interpretation": "Candidate unusual readings, not confirmed faults or energy waste.",
+    "forecast_error": "The next forecast requires a complete preceding 24 hours of history."
+  },
+  "invalid_missing_appliances.csv": {
+    "expected_error": "Missing required columns: ['Appliances']"
+  }
+}

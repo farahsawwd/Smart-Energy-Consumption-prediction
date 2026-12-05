@@ -1,0 +1,75 @@
+{
+  "bundle_version": 1,
+  "kind": "random_forest",
+  "parameters": {
+    "n_estimators": 200,
+    "max_depth": 8,
+    "min_samples_leaf": 3
+  },
+  "random_seed": 42,
+  "target": "Appliances",
+  "units": "Wh",
+  "horizon_minutes": 10,
+  "required_history_minutes": 1440,
+  "feature_schema_version": 1,
+  "prediction_floor_wh": 0.0,
+  "train_start": "2016-01-12 17:00:00",
+  "train_end": "2016-04-16 15:10:00",
+  "train_rows": 13670,
+  "sklearn_version": "1.7.2",
+  "numpy_version": "2.3.5",
+  "pandas_version": "2.2.3",
+  "joblib_version": "1.5.2",
+  "selection_metric": "validation MAE; RMSE then name break ties",
+  "validation_start": "2016-04-16 15:20:00",
+  "validation_end": "2016-04-26 21:50:00",
+  "validation_rows": 1480,
+  "validation_mae_wh": 24.660019252248446,
+  "validation_rmse_wh": 56.98312589933417,
+  "best_overall_validation_model": "forest_depth_8_leaf_3",
+  "final_test_evaluated": true,
+  "anomaly_calibrated": true,
+  "split_boundaries": {
+    "validation_start": "2016-04-16 15:20:00",
+    "calibration_start": "2016-04-26 22:00:00",
+    "test_start": "2016-05-07 04:40:00"
+  },
+  "data_sha256": "e7601453ceb2f346d6d721480d74438422705ce5ac5c504c1addfac540dff413",
+  "feature_columns": [
+    "lag_10m",
+    "lag_20m",
+    "lag_30m",
+    "lag_1h",
+    "lag_24h",
+    "mean_1h",
+    "std_1h",
+    "mean_24h",
+    "std_24h",
+    "time_sin",
+    "time_cos",
+    "day_of_week",
+    "is_weekend"
+  ],
+  "configuration": {
+    "random_seed": 42,
+    "validation_start": "2016-04-16 15:20:00",
+    "calibration_start": "2016-04-26 22:00:00",
+    "test_start": "2016-05-07 04:40:00",
+    "ridge_alphas": [
+      1.0,
+      10.0,
+      100.0
+    ],
+    "forest_n_estimators": 200,
+    "forest_max_depths": [
+      8,
+      null
+    ],
+    "forest_min_samples_leaf": [
+      3,
+      10
+    ]
+  },
+  "test_end": "2016-05-27 18:00:00",
+  "anomaly_threshold_wh": 260.70340020315666
+}

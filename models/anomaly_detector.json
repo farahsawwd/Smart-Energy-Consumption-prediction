@@ -1,0 +1,11 @@
+{
+  "threshold_wh": 260.70340020315666,
+  "quantile": 0.99,
+  "calibration_start": "2016-04-26 22:00:00",
+  "calibration_end": "2016-05-07 04:30:00",
+  "calibration_rows": 1480,
+  "model_fingerprint": "6f64130e67a722caef728e10f347ba2a946c0dba66aacdbd0b6ad670fcdc77a1",
+  "version": 1,
+  "comparison": "strictly_greater",
+  "quantile_method": "linear"
+}

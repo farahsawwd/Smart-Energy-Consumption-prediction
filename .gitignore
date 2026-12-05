@@ -1,6 +1,35 @@
+# Virtual environments
 .venv/
+.venv312/
+venv/
+
+# Python cache
 __pycache__/
 *.pyc
+
+# Environment variables
 .env
+
+# Compressed datasets
 data/*.zip
+
+# Jupyter Notebook checkpoints
 .ipynb_checkpoints/
+
+# Local editor settings
+.vscode/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Local backup
+energyiq_backup.py
+
+# Testing cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Operating system files
+.DS_Store
+Thumbs.db

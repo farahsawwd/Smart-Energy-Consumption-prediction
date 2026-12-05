@@ -1,0 +1,11 @@
+# Tested with Python 3.12. Includes existing processing and EDA dependencies.
+# Tested with Python 3.12
+numpy==2.3.5
+pandas==2.2.3
+scikit-learn==1.7.2
+joblib==1.5.2
+matplotlib==3.10.8
+seaborn==0.13.2
+streamlit==1.51.0
+altair==5.5.0
+reportlab==5.1.3

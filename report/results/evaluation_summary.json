@@ -1,0 +1,67 @@
+{
+  "evaluation_protocol": "rolling one-step; parameters and threshold frozen before test",
+  "test_start": "2016-05-07 04:40:00",
+  "test_end": "2016-05-27 18:00:00",
+  "test_readings": 2961,
+  "selected_model": "forest_depth_8_leaf_3",
+  "mae_wh": 25.705989890190505,
+  "rmse_wh": 59.58578798846579,
+  "mae_improvement_vs_persistence_percent": 3.8582340976959895,
+  "rmse_improvement_vs_persistence_percent": 10.848985647233047,
+  "training_p95_wh": 340.0,
+  "anomaly_threshold_wh": 260.70340020315666,
+  "candidate_anomalies": 39,
+  "alert_rate": 0.013171225937183385,
+  "high_flags": 34,
+  "low_flags": 5,
+  "anomaly_ground_truth_available": false,
+  "synthetic_scenarios": 12,
+  "synthetic_events": 60,
+  "calibration": {
+    "threshold_wh": 260.70340020315666,
+    "quantile": 0.99,
+    "calibration_start": "2016-04-26 22:00:00",
+    "calibration_end": "2016-05-07 04:30:00",
+    "calibration_rows": 1480,
+    "model_fingerprint": "6f64130e67a722caef728e10f347ba2a946c0dba66aacdbd0b6ad670fcdc77a1",
+    "version": 1,
+    "comparison": "strictly_greater",
+    "quantile_method": "linear"
+  },
+  "synthetic_config": {
+    "residual_quantile": 0.99,
+    "quantile_method": "linear",
+    "comparison": "strictly_greater",
+    "synthetic_seed": 2026,
+    "events_per_scenario": 5,
+    "spike_add_wh": [
+      150,
+      300,
+      600
+    ],
+    "drop_multipliers": [
+      0.5,
+      0.2,
+      0.0
+    ],
+    "sustained_add_wh": [
+      100,
+      200,
+      400
+    ],
+    "sustained_duration_readings": 6,
+    "flatline_duration_readings": [
+      3,
+      6,
+      12
+    ],
+    "follow_on_readings": 144
+  },
+  "caveats": [
+    "Alert rate is not a false-positive rate.",
+    "Synthetic precision/recall/F1 describe injected interventions only.",
+    "Follow-on 24-hour windows are excluded from synthetic point precision and reported separately.",
+    "Unchanged background is not verified normal; flatline interventions can include unchanged values.",
+    "No refitting or tuning was performed after test results were observed."
+  ]
+}
